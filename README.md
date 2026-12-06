@@ -1,4 +1,4 @@
-# SecureFree
+# 安卓17下允许截图模块
 
 **本模块由DeepSeek V4.1 Flash 1017制作**
 
